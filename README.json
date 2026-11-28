@@ -19,7 +19,7 @@
             "open_issues": 86,
             "owner": "IBM",
             "repo": "plex",
-            "stars": 11809,
+            "stars": 11810,
             "topics": [
               "design",
               "font",
@@ -44,7 +44,7 @@
             "open_issues": 79,
             "owner": "notofonts",
             "repo": "noto-cjk",
-            "stars": 4180,
+            "stars": 4182,
             "topics": []
           },
           "first_seen": "2026-08-28T20:48:51.342Z"
@@ -113,7 +113,7 @@
             "open_issues": 74,
             "owner": "adobe-fonts",
             "repo": "source-han-serif",
-            "stars": 9855,
+            "stars": 9857,
             "topics": [
               "cff",
               "cff2",
@@ -171,7 +171,7 @@
             "open_issues": 36,
             "owner": "ryanoasis",
             "repo": "nerd-fonts",
-            "stars": 65324,
+            "stars": 65327,
             "topics": [
               "font",
               "font-awesome",
@@ -206,7 +206,7 @@
             "open_issues": 8,
             "owner": "be5invis",
             "repo": "Sarasa-Gothic",
-            "stars": 13084,
+            "stars": 13088,
             "topics": [
               "font",
               "typeface"
@@ -230,7 +230,7 @@
             "open_issues": 5,
             "owner": "yuru7",
             "repo": "HackGen",
-            "stars": 2462,
+            "stars": 2463,
             "topics": [
               "font",
               "hackgen"
@@ -254,7 +254,7 @@
             "open_issues": 2,
             "owner": "yuru7",
             "repo": "udev-gothic",
-            "stars": 2073,
+            "stars": 2071,
             "topics": []
           },
           "first_seen": "2026-08-28T20:48:51.342Z"
@@ -337,13 +337,13 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "SFMono Square - patched font: SFMono + Migu 1M + Nerd Fonts",
+            "description": "SF Mono Square - patched font: SF Mono + Migu 1M + Nerd Fonts",
             "homepage": null,
             "id": 125698856,
             "language": "Python",
             "license": null,
-            "last_commit": "2026-11-27T15:41:03Z",
-            "open_issues": 1,
+            "last_commit": "2026-11-28T14:53:57Z",
+            "open_issues": 2,
             "owner": "delphinus",
             "repo": "homebrew-sfmono-square",
             "stars": 246,
@@ -377,7 +377,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T18:49:30.724Z",
+    "last_updated": "2026-11-28T17:28:25.348Z",
     "original_repository_info": {
       "archived": false,
       "description": "素晴らしい日本語フォントの一覧です",
