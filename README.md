@@ -1,11 +1,11 @@
 # Awesome Japanese fonts with stars
 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 545,482 | 🐛 102 | 📅 2026-09-02
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 546,135 | 🐛 102 | 📅 2026-09-02
 素晴らしい日本語フォントの一覧です
 
 ## ゴシック体
 
-* [IBM Plex sans jp](https://github.com/IBM/plex) ⭐ 11,814 | 🐛 86 | 🌐 CSS | 📅 2026-11-24
+* [IBM Plex sans jp](https://github.com/IBM/plex) ⭐ 11,818 | 🐛 88 | 🌐 CSS | 📅 2026-11-24
 * [Noto sans jp](https://github.com/googlefonts/noto-cjk) ⭐ 4,189 | 🐛 79 | 🌐 Python | 📅 2025-12-16
 * [Morisawa BIZ UDGothic](https://github.com/googlefonts/morisawa-biz-ud-gothic) ⭐ 678 | 🐛 24 | 🌐 Python | 📅 2026-11-10
 * [Murecho](https://github.com/positype/Murecho-Project) ⭐ 73 | 🐛 8 | 🌐 Makefile | 📅 2021-09-30
@@ -25,17 +25,17 @@
 
 ## 明朝体
 
-* [源ノ明朝](https://github.com/adobe-fonts/source-han-serif/blob/master/README-JP.md#%E6%BA%90%E3%83%8E%E6%98%8E%E6%9C%9D%E3%81%92%E3%82%93%E3%81%AE%E3%81%BF%E3%82%93%E3%81%A1%E3%82%87%E3%81%86) ⭐ 9,863 | 🐛 74 | 🌐 Shell | 📅 2024-07-30
-* [しっぽり明朝](https://github.com/fontdasu/ShipporiMincho) ⭐ 112 | 🐛 0 | 🌐 Python | 📅 2021-04-15
+* [源ノ明朝](https://github.com/adobe-fonts/source-han-serif/blob/master/README-JP.md#%E6%BA%90%E3%83%8E%E6%98%8E%E6%9C%9D%E3%81%92%E3%82%93%E3%81%AE%E3%81%BF%E3%82%93%E3%81%A1%E3%82%87%E3%81%86) ⭐ 9,868 | 🐛 74 | 🌐 Shell | 📅 2024-07-30
+* [しっぽり明朝](https://github.com/fontdasu/ShipporiMincho) ⭐ 113 | 🐛 0 | 🌐 Python | 📅 2021-04-15
 * [さわらび明朝](https://sawarabi-fonts.osdn.jp)
 * [Zen Antique Soft](https://fonts.google.com/specimen/Zen+Antique+Soft?subset=japanese#standard-styles)
 
 ## プログラミング用カスタムフォント
 
-* [Nerd Fonts](https://github.com/ryanoasis/nerd-fonts) ⭐ 65,351 | 🐛 36 | 🌐 CSS | 📅 2026-10-17
-* [Sarasa-Gothic](https://github.com/be5invis/Sarasa-Gothic) ⭐ 13,093 | 🐛 7 | 🌐 JavaScript | 📅 2026-11-26
-* [HackGen](https://github.com/yuru7/HackGen) ⭐ 2,465 | 🐛 5 | 🌐 Shell | 📅 2024-12-29
-* [UDEV Gothic](https://github.com/yuru7/udev-gothic) ⭐ 2,072 | 🐛 2 | 🌐 Python | 📅 2026-02-23
+* [Nerd Fonts](https://github.com/ryanoasis/nerd-fonts) ⭐ 65,362 | 🐛 36 | 🌐 CSS | 📅 2026-10-17
+* [Sarasa-Gothic](https://github.com/be5invis/Sarasa-Gothic) ⭐ 13,095 | 🐛 7 | 🌐 JavaScript | 📅 2026-11-26
+* [HackGen](https://github.com/yuru7/HackGen) ⭐ 2,467 | 🐛 5 | 🌐 Shell | 📅 2024-12-29
+* [UDEV Gothic](https://github.com/yuru7/udev-gothic) ⭐ 2,075 | 🐛 2 | 🌐 Python | 📅 2026-02-23
 * [PlemolJP](https://github.com/yuru7/PlemolJP) ⭐ 1,415 | 🐛 3 | 🌐 Shell | 📅 2026-08-10
 * [Cica](https://github.com/miiton/Cica) ⭐ 1,411 | 🐛 18 | 🌐 Python | 📅 2026-03-30
 * [Firge](https://github.com/yuru7/Firge) ⭐ 296 | 🐛 5 | 🌐 Shell | 📅 2024-04-23
@@ -54,4 +54,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
