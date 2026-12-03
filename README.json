@@ -19,7 +19,7 @@
             "open_issues": 88,
             "owner": "IBM",
             "repo": "plex",
-            "stars": 11818,
+            "stars": 11821,
             "topics": [
               "design",
               "font",
@@ -44,7 +44,7 @@
             "open_issues": 79,
             "owner": "notofonts",
             "repo": "noto-cjk",
-            "stars": 4189,
+            "stars": 4193,
             "topics": []
           },
           "first_seen": "2026-08-28T20:48:51.342Z"
@@ -110,7 +110,7 @@
             "language": "Shell",
             "license": "NOASSERTION",
             "last_commit": "2024-07-30T18:57:27Z",
-            "open_issues": 74,
+            "open_issues": 75,
             "owner": "adobe-fonts",
             "repo": "source-han-serif",
             "stars": 9868,
@@ -171,7 +171,7 @@
             "open_issues": 36,
             "owner": "ryanoasis",
             "repo": "nerd-fonts",
-            "stars": 65362,
+            "stars": 65375,
             "topics": [
               "font",
               "font-awesome",
@@ -206,7 +206,7 @@
             "open_issues": 7,
             "owner": "be5invis",
             "repo": "Sarasa-Gothic",
-            "stars": 13095,
+            "stars": 13100,
             "topics": [
               "font",
               "typeface"
@@ -254,7 +254,7 @@
             "open_issues": 2,
             "owner": "yuru7",
             "repo": "udev-gothic",
-            "stars": 2075,
+            "stars": 2076,
             "topics": []
           },
           "first_seen": "2026-08-28T20:48:51.342Z"
@@ -275,7 +275,7 @@
             "open_issues": 3,
             "owner": "yuru7",
             "repo": "PlemolJP",
-            "stars": 1415,
+            "stars": 1416,
             "topics": [
               "font"
             ]
@@ -377,7 +377,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T06:46:43.204Z",
+    "last_updated": "2026-12-03T11:16:12.099Z",
     "original_repository_info": {
       "archived": false,
       "description": "素晴らしい日本語フォントの一覧です",
